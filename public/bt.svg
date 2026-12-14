@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+
+    <rect width="64" height="64" rx="12" fill="#253D32"></rect>
+
+    <rect x="4" y="4" width="56" height="56" rx="9" stroke="#B99B60" stroke-width="1.5" fill="none"></rect>
+
+    <text x="32" y="43" font-family="Georgia, serif" font-style="italic" font-size="30" text-anchor="middle" fill="#B99B60">BT</text>
+
+</svg>

@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1797016312019,
+    "name": "Bruschetta al Pomodoro",
+    "category": "entrada"
+  },
+  {
+    "id": 1797016641343,
+    "name": "Spaghetti alla Carbonara",
+    "category": "prato principal"
+  },
+  {
+    "id": 1797016758543,
+    "name": "Tiramisù",
+    "category": "sobremesa"
+  },
+  {
+    "id": 1797242386782,
+    "name": "Lasagna di melenzane",
+    "category": "prato principal"
+  },
+  {
+    "id": 1797244875220,
+    "name": "Pizza margherita",
+    "category": "prato principal"
+  },
+  {
+    "id": 1797244891704,
+    "name": "Focaccia al Rosmarino",
+    "category": "entrada"
+  },
+  {
+    "id": 1797244918261,
+    "name": "Pannacotta",
+    "category": "sobremesa"
+  },
+  {
+    "id": 1797244966493,
+    "name": "Risotto ai Funghi",
+    "category": "prato principal"
+  },
+  {
+    "id": 1797244978492,
+    "name": "Gelato Artigianale",
+    "category": "sobremesa"
+  },
+  {
+    "id": 1797246667130,
+    "name": "Gnocchi al Pesto",
+    "category": "prato principal"
+  },
+  {
+    "id": 1797246711666,
+    "name": "Insalada Caprese",
+    "category": "entrada"
+  },
+  {
+    "id": 1797246736628,
+    "name": "Carpaccio di Manzo",
+    "category": "entrada"
+  },
+  {
+    "id": 1797246965837,
+    "name": "Spaghetti alla carbonara",
+    "category": "entrada"
+  }
+]

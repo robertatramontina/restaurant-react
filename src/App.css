@@ -1,0 +1,201 @@
+:root {
+    --restaurant-green: #253D32;
+    --restaurant-gold: #B99B60;
+    --restaurant-cream: #F4EFE5;
+    --restaurant-brown: #42352D;
+}
+
+body {
+    margin: 0;
+    background-color: var(--restaurant-cream);
+    color: var(--restaurant-brown);
+}
+
+#root {
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--restaurant-cream);
+}
+
+main {
+    flex: 1;
+    background-color: var(--restaurant-cream);
+}
+
+/* Navbar e rodapé */
+
+.restaurant-navbar,
+.restaurant-footer {
+    background-color: var(--restaurant-green);
+    color: var(--restaurant-gold);
+}
+
+.navbar .restaurant-brand {
+    color: var(--restaurant-gold);
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-style: italic;
+}
+
+.navbar .restaurant-brand:hover {
+    color: var(--restaurant-cream);
+}
+
+/* Botões */
+
+.btn.restaurant-button {
+    background-color: var(--restaurant-green);
+    color: var(--restaurant-cream);
+    border: 1px solid var(--restaurant-green);
+}
+
+.btn.restaurant-button:hover {
+    background-color: var(--restaurant-gold);
+    color: var(--restaurant-green);
+}
+
+.btn.restaurant-outline {
+    color: var(--restaurant-gold);
+    border: 1px solid var(--restaurant-gold);
+}
+
+.btn.restaurant-outline:hover {
+    background-color: var(--restaurant-gold);
+    color: var(--restaurant-green);
+}
+
+/* Títulos */
+
+h1, h2, h3 {
+    color: var(--restaurant-green);
+    font-family: Georgia, serif;
+}
+
+/* Cards */
+
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card-header.restaurant-navbar {
+    background-color: var(--restaurant-green);
+    color: var(--restaurant-gold);
+}
+
+/* Formulários */
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-control,
+.form-select {
+    border-radius: 6px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--restaurant-gold);
+    box-shadow: 0 0 0 3px rgba(185, 155, 96, 0.2);
+}
+
+/* Homepage */
+
+.restaurant-hero {
+    background-color: var(--restaurant-green);
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--restaurant-cream);
+}
+
+.restaurant-hero h1 {
+    font-size: clamp(42px, 8vw, 65px);
+    font-style: italic;
+    color: var(--restaurant-cream);
+}
+
+.hero-subtitle {
+    color: var(--restaurant-gold);
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.btn.restaurant-gold-button {
+    background-color: var(--restaurant-gold);
+    color: var(--restaurant-green);
+    padding: 12px 25px;
+}
+
+.btn.restaurant-gold-button:hover {
+    background-color: var(--restaurant-cream);
+    color: var(--restaurant-green);
+}
+
+.category-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Progresso dos pedidos */
+
+.order-progress {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    padding: 15px 0;
+}
+
+.order-stage {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: #999;
+    position: relative;
+}
+
+.stage-circle {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    z-index: 1;
+}
+
+.order-stage.completed {
+    color: var(--restaurant-green);
+}
+
+.order-stage.completed .stage-circle {
+    background-color: var(--restaurant-green);
+    color: var(--restaurant-gold);
+}
+
+.order-stage:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 17px;
+    left: 50%;
+    width: 100%;
+    height: 3px;
+    background-color: #ddd;
+}
+
+.order-stage.completed:has(+ .completed)::after {
+    background-color: var(--restaurant-green);
+}

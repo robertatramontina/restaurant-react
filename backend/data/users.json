@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1000,
+    "name": "Roberta",
+    "email": "roberta@email.com",
+    "password": "12345678",
+    "role": "consumidor"
+  },
+  {
+    "id": 1001,
+    "name": "Gestor",
+    "email": "gestor@bellatavola.pt",
+    "password": "12345678",
+    "role": "gestor"
+  },
+  {
+    "id": 1002,
+    "name": "Cozinheiro",
+    "email": "cozinha@bellatavola.pt",
+    "password": "12345678",
+    "role": "cozinha"
+  },
+  {
+    "id": 1797018871926,
+    "name": "Carolina",
+    "email": "carol@email.com",
+    "password": "12345678",
+    "role": "consumidor"
+  },
+  {
+    "id": 1797019187778,
+    "name": "Antonella",
+    "email": "antonella@email.com",
+    "password": "12345678",
+    "role": "consumidor"
+  },
+  {
+    "id": 1797244437593,
+    "name": "Teste",
+    "email": "teste@email.com",
+    "password": "12345678",
+    "role": "consumidor"
+  },
+  {
+    "id": 1797246397152,
+    "name": "Rodrigo",
+    "email": "rodrigo@email.com",
+    "password": "12345678",
+    "role": "consumidor"
+  }
+]
