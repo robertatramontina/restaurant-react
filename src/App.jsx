@@ -11,6 +11,7 @@ import ConsumidorPage from "./pages/ConsumidorPage";
 import CozinhaPage from "./pages/CozinhaPage";
 import ProtectedRoute from "./components/layouts/ProtectedRoute";
 import MeusPedidosPage from "./pages/MeusPedidosPage";
+import NotFoundPage from "./pages/NotFoundPage";
 
 const routes = createBrowserRouter([
     {
@@ -20,6 +21,8 @@ const routes = createBrowserRouter([
             { index: true, element: <Homepage /> },
             { path: "login", element: <LoginPage /> },
             { path: "signup", element: <Signup /> },
+            //* qualquer caminho que não corresponda às rotas
+            { path: "*", element: <NotFoundPage /> },
 
             {
                 element: <ProtectedRoute allowedRoles={["gestor"]} />,

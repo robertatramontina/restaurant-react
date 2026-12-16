@@ -50,5 +50,31 @@
       }
     ],
     "status": "entregue"
+  },
+  {
+    "id": 1797445592792,
+    "userId": 1797445538296,
+    "customerName": "Leonardo",
+    "items": [
+      {
+        "id": 1797016312019,
+        "name": "Bruschetta al Pomodoro",
+        "category": "entrada",
+        "quantity": 1
+      },
+      {
+        "id": 1797244875220,
+        "name": "Pizza margherita",
+        "category": "prato principal",
+        "quantity": 1
+      },
+      {
+        "id": 1797244918261,
+        "name": "Pannacotta",
+        "category": "sobremesa",
+        "quantity": 1
+      }
+    ],
+    "status": "em confecção"
   }
 ]

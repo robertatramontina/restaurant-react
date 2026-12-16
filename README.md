@@ -54,21 +54,27 @@ Projeto final do módulo de React — CESAE Digital.
 - Validação das transições de estado dos pedidos.
 - Persistência do login através de localStorage.
 - Identidade visual personalizada.
+- Página personalizada de erro 404 para rotas inexistentes.
+- Apresentação de elementos de navegação de acordo com o estado de autenticação e o perfil do utilizador.
 
 ## Conceitos React aplicados
 
 - Componentes reutilizáveis.
 - Passagem de dados e funções através de props.
-- Gestão de estado com useState.
-- Gestão de efeitos com useEffect.
-- Partilha de dados através de Context API e useContext.
-- Navegação com React Router e useNavigate.
-- Layout master com Outlet.
-- Rotas protegidas por perfil de utilizador.
-- Renderização condicional.
+- Gestão de estado com `useState`.
+- Gestão de efeitos com `useEffect`.
+- Partilha de dados através de Context API e `useContext`.
+- Criação de um hook personalizado: `useAuth`.
+- Navegação com React Router, `Link` e `useNavigate`.
+- Layout master através do componente `FrontOffice` e utilização de `Outlet`.
+- Rotas protegidas por autenticação e perfil de utilizador.
+- Rota de fallback para caminhos inexistentes.
+- Renderização condicional de elementos de acordo com a autenticação e o perfil do utilizador.
 - Formulários e validação de dados.
-- Comunicação com API através de fetch.
+- Manipulação de arrays através de `map`, `find`, `filter` e `reduce`.
+- Comunicação com a API através de `fetch`.
 - Métodos HTTP GET, POST e PUT.
+- Atualização periódica de dados com `setInterval` e limpeza com `clearInterval`.
 
 ## Estrutura do projeto
 
@@ -106,7 +112,8 @@ restaurant-react/
 │   │   ├── GestorPage.jsx
 │   │   ├── ConsumidorPage.jsx
 │   │   ├── CozinhaPage.jsx
-│   │   └── MeusPedidosPage.jsx
+│   │   ├── MeusPedidosPage.jsx
+│   │   └── NotFoundPage.jsx
 │   ├── App.jsx
 │   ├── App.css
 │   ├── index.css
@@ -164,12 +171,25 @@ As credenciais apresentadas destinam-se exclusivamente a testes.
 | Rota | Acesso |
 |---|---|
 | `/` | Público |
-| `/login` | Visitante |
-| `/signup` | Visitante |
+| `/login` | Público |
+| `/signup` | Público |
 | `/gestor` | Gestor |
 | `/consumidor` | Consumidor |
 | `/cozinha` | Gestor e Cozinha |
 | `/meus-pedidos` | Consumidor |
+| `*` | Página de erro 404 |
+
+## Autenticação e controlo de acesso
+
+- Registo de novos utilizadores com o perfil de consumidor.
+- Verificação das credenciais através da API.
+- Gestão centralizada do estado de autenticação através de `AuthContext`.
+- Hook personalizado `useAuth` para acesso ao contexto.
+- Persistência do estado de autenticação através de `localStorage`.
+- Funcionalidade de logout.
+- Proteção de rotas através do componente `ProtectedRoute`.
+- Controlo de acesso às páginas de acordo com o perfil do utilizador.
+- Renderização condicional dos elementos de navegação.
 
 ## Endpoints da API
 

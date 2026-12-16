@@ -1,9 +1,14 @@
 import { createContext, useContext, useState } from "react";
 
+
+//1. criar o contexto
 export const AuthContext = createContext(null);
 
+
+//2.criar o componente provider
 export const AuthProvider = ({ children }) => {
 
+    //recupera o utilizador, se tiver no localstorage
     const [user, setUser] = useState(() =>
         JSON.parse(localStorage.getItem("user") ?? "null")
     );
@@ -40,6 +45,7 @@ export const AuthProvider = ({ children }) => {
         localStorage.removeItem("user");
     };
 
+    //disponibiliza os dados e funções do contexto
     return (
         <AuthContext.Provider value={{ user, login, logout }}>
             {children}
@@ -47,4 +53,7 @@ export const AuthProvider = ({ children }) => {
     );
 };
 
-export const useAuth = () => useContext(AuthContext);
+//3. criar o hook personalizado
+export function useAuth() {
+    return useContext(AuthContext);
+}

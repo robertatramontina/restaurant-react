@@ -26,26 +26,5 @@
     "email": "carol@email.com",
     "password": "12345678",
     "role": "consumidor"
-  },
-  {
-    "id": 1797019187778,
-    "name": "Antonella",
-    "email": "antonella@email.com",
-    "password": "12345678",
-    "role": "consumidor"
-  },
-  {
-    "id": 1797244437593,
-    "name": "Teste",
-    "email": "teste@email.com",
-    "password": "12345678",
-    "role": "consumidor"
-  },
-  {
-    "id": 1797246397152,
-    "name": "Rodrigo",
-    "email": "rodrigo@email.com",
-    "password": "12345678",
-    "role": "consumidor"
   }
 ]
